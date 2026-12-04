@@ -190,6 +190,15 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-2 ml-auto shrink-0">
+            <a
+              href="https://dashboard.riterapublishing.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden lg:inline-flex items-center justify-center rounded-xl transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-500"
+            >
+              <Image src="/login-button-v2.png" alt="Login" width={156} height={52} className="h-[52px] w-[156px] object-contain" />
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
             {/* Hamburger */}
             <button
               ref={hamburgerBtnRef}
@@ -263,6 +272,16 @@ export default function Header() {
 
             {/* Drawer footer CTA */}
             <div className="p-4 border-t border-gray-100 space-y-2">
+              <a
+                href="https://dashboard.riterapublishing.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setMenuOpen(false)}
+                className="flex items-center justify-center w-full rounded-xl transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
+              >
+                <Image src="/login-button-v2.png" alt="Login" width={180} height={60} className="h-[60px] w-[180px] object-contain" />
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
               <Link
                 href="/packages"
                 className="flex items-center justify-center w-full py-3 bg-amber-400 text-gray-900 font-bold rounded-xl text-sm hover:bg-amber-300 transition-colors duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
