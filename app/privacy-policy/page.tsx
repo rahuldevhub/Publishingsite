@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_URL } from "@/lib/site";
 
-const LAST_UPDATED = "March 2026";
+const LAST_UPDATED = "December 2026";
 const CONTACT_EMAIL = "contact@riterapublishing.com";
 
 export const metadata: Metadata = {
@@ -35,7 +35,7 @@ const SECTIONS = [
     content: [
       {
         sub: "Information you provide directly",
-        body: "When you submit a publishing enquiry, fill out a contact form, subscribe to our newsletter, or submit work to LitSpace, we collect your name, email address, phone number, and any content you voluntarily share.",
+        body: "When you submit a publishing enquiry, fill out a contact form, or subscribe to our newsletter, we collect your name, email address, phone number, and any content you voluntarily share.",
       },
       {
         sub: "Usage data",

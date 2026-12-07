@@ -13,14 +13,6 @@ function AmberBadge({ label }: { label: string }) {
   );
 }
 
-function RedBadge({ label }: { label: string }) {
-  return (
-    <span style={{ background: "#fee2e2", color: "#991b1b", borderRadius: 9999, padding: "2px 8px", fontSize: 11, fontWeight: 600, display: "inline-flex", alignItems: "center" }}>
-      {label}
-    </span>
-  );
-}
-
 function GreenBadge({ label }: { label: string }) {
   return (
     <span style={{ background: "#dcfce7", color: "#166534", borderRadius: 9999, padding: "2px 8px", fontSize: 11, fontWeight: 600, display: "inline-flex", alignItems: "center" }}>
@@ -100,29 +92,6 @@ const contentItems = [
   },
 ];
 
-const communityItems = [
-  {
-    label: "Litspace Posts",
-    href: "/admin/litspace-posts",
-    description: "Review and approve community submissions",
-    icon: (
-      <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" />
-      </svg>
-    ),
-  },
-  {
-    label: "Comments",
-    href: "/admin/comments",
-    description: "Moderate and manage user comments",
-    icon: (
-      <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" />
-      </svg>
-    ),
-  },
-];
-
 // ── Page ─────────────────────────────────────────────────────────────────────
 
 export default async function DashboardPage() {
@@ -152,10 +121,6 @@ export default async function DashboardPage() {
     supabase.from("careers").select("*", { count: "exact", head: true }),
     supabase.from("careers").select("*", { count: "exact", head: true }).eq("status", "active"),
     supabase.from("employees").select("*", { count: "exact", head: true }),
-    supabase.from("litspace_posts").select("*", { count: "exact", head: true }),
-    supabase.from("litspace_posts").select("*", { count: "exact", head: true }).eq("approved", false),
-    supabase.from("comments").select("*", { count: "exact", head: true }),
-    supabase.from("comments").select("*", { count: "exact", head: true }).eq("approved", false),
     supabase.from("contact_enquiries").select("*", { count: "exact", head: true }),
     supabase.from("newsletter_subscribers").select("*", { count: "exact", head: true }),
     supabase.from("lead_captures").select("*", { count: "exact", head: true }),
@@ -174,10 +139,6 @@ export default async function DashboardPage() {
     careersTotal,
     careersActive,
     employeesTotal,
-    litspaceTotal,
-    litspacePending,
-    commentsTotal,
-    commentsPending,
     contactEnquiriesTotal,
     newsletterSubscribersTotal,
     leadCapturesTotal,
@@ -309,51 +270,6 @@ export default async function DashboardPage() {
                 <div>
                   <h3 className="font-semibold text-gray-900 group-hover:text-gray-700">Case Studies</h3>
                   <p className="mt-0.5 text-sm text-gray-500">Author success stories with PDF downloads</p>
-                </div>
-              </div>
-            </a>
-
-          </div>
-        </div>
-
-        {/* Community Management */}
-        <div>
-          <div className="mb-6">
-            <h2 className="text-2xl font-bold text-gray-900">Community Management</h2>
-            <p className="mt-1 text-sm text-gray-500">Manage user-generated content and engagement.</p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-
-            {/* Litspace Posts */}
-            <a href="/admin/litspace-posts" className="group bg-white rounded-xl border border-gray-200 p-6 hover:border-gray-400 hover:shadow-sm transition-all">
-              <div className="flex items-start gap-4">
-                <div className="p-2.5 rounded-lg bg-gray-100 text-gray-600 group-hover:bg-gray-900 group-hover:text-white transition-colors">
-                  {communityItems[0].icon}
-                </div>
-                <div>
-                  <h3 className="font-semibold text-gray-900 group-hover:text-gray-700">Litspace Posts</h3>
-                  <p className="mt-0.5 text-sm text-gray-500">Review and approve community submissions</p>
-                  <StatsLine>
-                    <Count n={litspaceTotal} label="posts" />
-                    {litspacePending > 0 && <AmberBadge label={`${litspacePending} pending`} />}
-                  </StatsLine>
-                </div>
-              </div>
-            </a>
-
-            {/* Comments */}
-            <a href="/admin/comments" className="group bg-white rounded-xl border border-gray-200 p-6 hover:border-gray-400 hover:shadow-sm transition-all">
-              <div className="flex items-start gap-4">
-                <div className="p-2.5 rounded-lg bg-gray-100 text-gray-600 group-hover:bg-gray-900 group-hover:text-white transition-colors">
-                  {communityItems[1].icon}
-                </div>
-                <div>
-                  <h3 className="font-semibold text-gray-900 group-hover:text-gray-700">Comments</h3>
-                  <p className="mt-0.5 text-sm text-gray-500">Moderate and manage user comments</p>
-                  <StatsLine>
-                    <Count n={commentsTotal} label="comments" />
-                    {commentsPending > 0 && <RedBadge label={`${commentsPending} pending`} />}
-                  </StatsLine>
                 </div>
               </div>
             </a>

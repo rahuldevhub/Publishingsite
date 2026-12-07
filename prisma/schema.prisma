@@ -121,39 +121,6 @@ model Book {
   @@map("books")
 }
 
-// Litspace Categories
-model LitspaceCategory {
-  id        String          @id @default(uuid())
-  name      String
-  slug      String          @unique
-  createdAt DateTime        @default(now()) @map("created_at")
-  posts     LitspacePost[]
-
-  @@map("litspace_categories")
-}
-
-// Litspace Posts
-model LitspacePost {
-  id           String            @id @default(uuid())
-  title        String
-  slug         String            @unique
-  excerpt      String?           @db.Text
-  content      String            @db.Text
-  writerName   String            @map("writer_name")
-  writerEmail  String            @map("writer_email")
-  categoryId   String            @map("category_id")
-  approved     Boolean           @default(false)
-  featured     Boolean           @default(false)
-  metaTitle    String?           @map("meta_title")
-  metaDescription String?        @map("meta_description") @db.Text
-  createdAt    DateTime          @default(now()) @map("created_at")
-  updatedAt    DateTime          @updatedAt @map("updated_at")
-  
-  category     LitspaceCategory  @relation(fields: [categoryId], references: [id])
-
-  @@map("litspace_posts")
-}
-
 // Careers
 model Career {
   id                String   @id @default(uuid())

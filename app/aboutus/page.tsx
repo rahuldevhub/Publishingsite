@@ -430,7 +430,7 @@ export default function AboutPage() {
         </section>
 
         {/* ── 7. JADE JULEP ANTHOLOGIES ── */}
-        <section id="anthologies-litspace" className="scroll-mt-28 max-w-7xl mx-auto px-6 py-20 lg:py-28">
+        <section id="anthologies" className="scroll-mt-28 max-w-7xl mx-auto px-6 py-20 lg:py-28">
           <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
             {/* Text (left) */}
             <div>
@@ -438,25 +438,22 @@ export default function AboutPage() {
                 Ritera Exclusive
               </p>
               <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6 leading-tight">
-                Anthologies &amp; LitSpace
+                Anthologies
               </h2>
               <p className="text-gray-600 leading-relaxed text-base lg:text-lg mb-4">
-                If you&apos;ve ever dreamed of self-publishing a book for free online in India, LitSpace makes it possible. 
-                Through our LitSpace initiative, poets and short-story writers can publish their work for free in our 
-                curated anthology collections — a platform built for emerging voices who deserve a stage. Whether 
-                you&apos;re a first-time author or an experienced writer exploring a new format, LitSpace is your space to be heard.
+                Our curated anthology collections bring together poets and short-story writers,
+                celebrating emerging voices alongside writers exploring a new format.
               </p>
               <p className="text-gray-600 leading-relaxed text-base lg:text-lg">
                 <span className="font-semibold text-gray-900">Jade Julep</span> is our flagship annual anthology — a vibrant celebration of voices, 
-                genres, and perspectives that showcases the very best of Indian literary talent. A cost-free book publishing opportunity in India that 
-                doesn&apos;t compromise on quality or reach.
+                genres, and perspectives that showcases Indian literary talent.
 
               </p>
               <Link
-                href="/litspace"
+                href="/books"
                 className="inline-block mt-8 px-6 py-3 bg-gray-900 text-white font-semibold rounded-xl hover:bg-gray-700 transition-colors text-sm"
               >
-                Publish for Free via LitSpace
+                Explore Our Books
               </Link>
             </div>
 
@@ -597,7 +594,7 @@ export default function AboutPage() {
               Where would you like to go next?
             </h2>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
                 {
                   question: "Ready to publish?",
@@ -606,16 +603,6 @@ export default function AboutPage() {
                   icon: (
                     <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
-                    </svg>
-                  ),
-                },
-                {
-                  question: "Publish for free?",
-                  cta: "LitSpace",
-                  href: "/litspace",
-                  icon: (
-                    <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
                     </svg>
                   ),
                 },

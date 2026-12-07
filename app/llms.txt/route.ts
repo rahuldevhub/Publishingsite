@@ -41,7 +41,6 @@ ${Object.values(facts.socialProfiles).map((url) => `- ${url}`).join("\n")}
 - Books and authors: ${facts.url}/books
 - Case studies: ${facts.url}/case-studies
 - Contact: ${facts.url}/contact
-- LitSpace community: ${facts.url}/litspace
 ${HOMEPAGE_PILLARS.map((guide) => `- ${guide.title}: ${facts.url}/blog/${guide.slug}`).join("\n")}
 `;
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });

@@ -12,7 +12,7 @@ const NAV_LINKS: NavLink[] = [
   { label: "About", href: "/aboutus", sections: [
     { label: "Our Community", href: "/aboutus#virtual-meet" },
     { label: "Author Interviews", href: "/aboutus#author-interviews" },
-    { label: "Anthologies & LitSpace", href: "/aboutus#anthologies-litspace" },
+    { label: "Anthologies", href: "/aboutus#anthologies" },
     { label: "Our Team", href: "/aboutus#our-team" },
   ] },
   { label: "Packages", href: "/packages", sections: [
@@ -20,7 +20,6 @@ const NAV_LINKS: NavLink[] = [
     { label: "Build Your Own Package", href: "/packages#custom-builder" },
   ] },
   { label: "Books",         href: "/books" },
-  { label: "Litspace",      href: "/litspace", badge: "Popular" },
   { label: "Case Studies",  href: "/case-studies" },
   { label: "Guides",        href: "/blog" },
   // { label: "Careers",  href: "/careers" },

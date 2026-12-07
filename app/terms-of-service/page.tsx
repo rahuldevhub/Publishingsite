@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_URL } from "@/lib/site";
 
-const LAST_UPDATED = "March 2026";
+const LAST_UPDATED = "December 2026";
 const CONTACT_EMAIL = "contact@riterapublishing.com";
 
 export const metadata: Metadata = {
@@ -52,10 +52,6 @@ const SECTIONS = [
         body: "Ritera Publishing offers self-publishing services including editing, cover design, formatting, ISBN registration, distribution to platforms such as Amazon and Flipkart, and marketing support. Specific services are defined in your chosen package agreement.",
       },
       {
-        sub: "LitSpace community platform",
-        body: "LitSpace is a community platform where writers may submit poetry, short stories, and articles for publication in our anthologies or online platform. Submission of content to LitSpace implies consent for us to publish, edit, and distribute that content as part of our anthology collections.",
-      },
-      {
         sub: "Service availability",
         body: "We strive to maintain continuous service availability but do not guarantee uninterrupted access. We reserve the right to modify, suspend, or discontinue any service with reasonable notice.",
       },
@@ -85,7 +81,7 @@ const SECTIONS = [
     content: [
       {
         sub: "Original content",
-        body: "By submitting content for publishing or to LitSpace, you confirm that: (a) the work is your original creation; (b) you hold all necessary rights to publish it; (c) it does not infringe any third-party intellectual property rights; and (d) it does not violate any applicable law.",
+        body: "By submitting content for publishing, you confirm that: (a) the work is your original creation; (b) you hold all necessary rights to publish it; (c) it does not infringe any third-party intellectual property rights; and (d) it does not violate any applicable law.",
       },
       {
         sub: "Prohibited content",

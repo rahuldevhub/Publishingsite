@@ -91,22 +91,11 @@ const nextConfig: NextConfig = {
 
       // Legacy category routes reported as 404s in Google Search Console.
       {
-        source: "/litspace-category/:slug*",
-        destination: "/litspace/category/:slug*",
-        permanent: true,
-      },
-      {
         source: "/blog-category/:slug*",
         destination: "/blog/category/:slug*",
         permanent: true,
       },
 
-      // Legacy LitSpace URLs reported by Search Console.
-      {
-        source: "/literayhub-short-stories",
-        destination: "/litspace/category/short-story",
-        permanent: true,
-      },
       ...consolidatedBlogRedirects.map(([source, destination]) => ({
         source,
         destination,

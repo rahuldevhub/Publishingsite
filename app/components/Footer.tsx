@@ -17,8 +17,6 @@ const QUICK_LINKS = [
 ];
 
 const COMMUNITY_LINKS = [
-  { label: "Litspace",          href: "/litspace" },
-  { label: "Submit Your Work",  href: "/litspace/submit" },
   { label: "Blog",              href: "/blog" },
   { label: "Careers",          href: "/careers" },
 ];

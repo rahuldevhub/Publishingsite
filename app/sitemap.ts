@@ -50,7 +50,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/books`, priority: 0.8, changeFrequency: "monthly" },
     { url: `${SITE}/aboutus`, priority: 0.7, changeFrequency: "monthly" },
     { url: `${SITE}/people-behind-ritera`, priority: 0.6, changeFrequency: "monthly" },
-    { url: `${SITE}/litspace`, priority: 0.6, changeFrequency: "weekly" },
     { url: `${SITE}/contact`, priority: 0.5, changeFrequency: "yearly" },
   ];
 

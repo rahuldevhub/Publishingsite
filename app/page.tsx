@@ -387,29 +387,6 @@ export default async function HomePage() {
 
        
 
-        {/* ── 10. LITSPACE CTA ── */}
-        <section className="bg-gray-800 text-white">
-          <div className="max-w-4xl mx-auto px-6 py-20 text-center">
-            <FadeIn>
-              <div className="inline-flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-4 py-1.5 mb-6">
-                <span className="text-xs font-semibold text-gray-300 tracking-wide">LitSpace — Free Publishing</span>
-              </div>
-              <h2 className="text-3xl lg:text-4xl font-bold mb-5">
-                Want to Publish for Free?
-              </h2>
-              <p className="text-gray-400 text-base lg:text-lg leading-relaxed max-w-xl mx-auto mb-8">
-                Share your poetry, short stories, and articles on LitSpace, our community platform for emerging writers. 
-              </p>
-              <Link
-                href="/litspace/submit"
-                className="inline-flex items-center gap-2 px-7 py-4 bg-white text-gray-900 font-bold rounded-xl hover:bg-gray-100 hover:-translate-y-0.5 transition-all duration-200 ease-out text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
-              >
-                Start Writing →
-              </Link>
-            </FadeIn>
-          </div>
-        </section>
-
         {/* ── VERIFIED EXPERIENCE, EXAMPLES & SOURCES ── */}
         <HomepageEvidenceSection />
 
